@@ -1,6 +1,6 @@
 # Catch the Leak: Track Who Sells Your Email
 
-**By Anthony W. Ford, Jr. (Tony Ford)** · awfordjr@gmail.com
+**By Anthony W. Ford, Jr. (Tony Ford) & AI Team** · awfordjr@gmail.com
 
 ![Catch the Leak cover](cover.png)
 
@@ -29,7 +29,7 @@ If mail sent to `NewEgg@yourdomain.com` shows up from anyone **other than NewEgg
 
 This is my own original idea, and I've been doing it for years, mostly with other domain hosts. Today I use **Cloudflare** for all my domains because its email forwarding is free and simple, so that's what this guide walks you through.
 
-This guide was made by **Grok AI Pro** from my prompts, and she deserves full credit for it. The idea and the years of doing it are mine; Grok turned them into the simplest steps and pictures so everyone can understand and follow it.
+The idea is mine, and the AI Team helped turn it into the simplest steps and pictures so everyone can understand and follow it. 
 
 ## What's inside
 
@@ -44,10 +44,10 @@ This guide was made by **Grok AI Pro** from my prompts, and she deserves full cr
 
 ## Credits
 
-Guide made by Grok AI Pro from Tony Ford's prompts. Images created & provided by Grok AI Pro. Illustrations are drawings, not real screenshots, so your screens may look a little different.
+By Anthony W. Ford, Jr. (Tony Ford) & AI Team. Illustrations are drawings, not real screenshots, so your screens may look a little different.
 
 ## License
 
-Free for non-commercial use. Share the unchanged PDF freely. No changes, no rebranding, no credit-taking, no selling or profit. (CC BY-NC-ND 4.0)
+Freeware, not open source. Anyone, including businesses, may use it and share the unchanged PDF free. No changes, no rebranding, no credit-taking, no selling or profit of any kind, and no sharing it with or inside paid content.
 
 © 2026 Anthony W. Ford, Jr. (Tony Ford) · awfordjr@gmail.com

@@ -1,6 +1,6 @@
 # Tony Ford's Free Guides
 
-**Created by Anthony W. Ford, Jr. (Tony Ford)** · awfordjr@gmail.com
+**By Anthony W. Ford, Jr. (Tony Ford) & AI Team** · awfordjr@gmail.com
 
 Free, simple, step-by-step guides anyone can follow. Each guide is a nicely designed PDF you can read right here on GitHub or download.
 
@@ -15,10 +15,10 @@ More guides are coming soon.
 
 ## 🤝 Credits
 
-The ideas and experience are mine. The guides are made by **Grok AI Pro** from my prompts, and all images are created and provided by Grok AI Pro.
+By Anthony W. Ford, Jr. (Tony Ford) & AI Team. The ideas and experience are mine. Illustrations are drawings, not real screenshots, so your screens may look a little different.
 
 ## 📜 License
 
-Free for non-commercial use. Share the unchanged files freely. No changes, no rebranding, no credit-taking, no selling or profit. (CC BY-NC-ND 4.0)
+Freeware, not open source. Anyone, including businesses, may use it and share the unchanged files free. No changes, no rebranding, no credit-taking, no selling or profit of any kind, and no sharing it with or inside paid content.
 
 © 2026 Anthony W. Ford, Jr. (Tony Ford) · awfordjr@gmail.com

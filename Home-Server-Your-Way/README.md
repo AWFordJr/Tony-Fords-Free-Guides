@@ -1,6 +1,6 @@
 # Home Server, Your Way: Build Your Own Free Web Server with XAMPP + Cloudflare
 
-**By Anthony W. Ford, Jr. (Tony Ford)** · awfordjr@gmail.com
+**By Anthony W. Ford, Jr. (Tony Ford) & AI Team** · awfordjr@gmail.com
 
 ![Home Server, Your Way cover](cover.png)
 
@@ -23,7 +23,7 @@ I use Windows, and I use **Cloudflare** for all of my domains. This guide walks 
 
 XAMPP is built for development, not as a hardened production server. This is a clear way to put a simple personal or practice site online — not a license to host other people's private data, take payments, or skip your internet provider's rules.
 
-This guide was made by **Grok AI Pro** from my prompts, and she deserves full credit for it. The idea and the way I run things are mine; Grok turned them into the simplest steps and pictures so everyone can understand and follow it. Every step was checked against official documentation in November 2026.
+The idea is mine, and the AI Team helped turn it into the simplest steps and pictures so everyone can understand and follow it. Every step was checked against official documentation in November 2026.
 
 ## What's inside
 
@@ -41,10 +41,10 @@ This guide was made by **Grok AI Pro** from my prompts, and she deserves full cr
 
 ## Credits
 
-Guide made by Grok AI Pro from Tony Ford's prompts. Images created & provided by Grok AI Pro. Illustrations are drawings, not real screenshots, so your screens may look a little different.
+By Anthony W. Ford, Jr. (Tony Ford) & AI Team. Illustrations are drawings, not real screenshots, so your screens may look a little different.
 
 ## License
 
-Free for non-commercial use. Share the unchanged PDF freely. No changes, no rebranding, no credit-taking, no selling or profit. (CC BY-NC-ND 4.0)
+Freeware, not open source. Anyone, including businesses, may use it and share the unchanged PDF free. No changes, no rebranding, no credit-taking, no selling or profit of any kind, and no sharing it with or inside paid content.
 
 © 2026 Anthony W. Ford, Jr. (Tony Ford) · awfordjr@gmail.com
